@@ -1,0 +1,423 @@
+/* --- BASE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --bg-dark: #121921;
+    --bg-card: #1d2733;
+    --bg-light-card: #ececec;
+    --primary-color: #0d6efd;
+    --teal-button: #00667e;
+    --text-dark: #111;
+    --text-light: #fff;
+    --text-muted: #888;
+    --border-color: #334454;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+}
+
+/* --- LOGIN & CADASTRO --- */
+.cadastro-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.cadastro-quadro {
+    display: flex;
+    width: 90%;
+    max-width: 900px;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.cadastro-logo .logo-grande {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.cadastro-cartao {
+    background-color: var(--bg-light-card);
+    color: var(--text-dark);
+    padding: 30px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.cadastro-cartao h1 {
+    font-size: 1.4rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cadastro-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.input-group label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.input-group input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.senha-quadro {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.senha-quadro input {
+    width: 100%;
+}
+
+.senha-mostrar {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.senha-esqueci {
+    font-size: 0.75rem;
+    color: var(--teal-button);
+    text-align: right;
+    text-decoration: none;
+}
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.75rem;
+}
+
+.botao {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.botao1 {
+    background-color: var(--teal-button);
+    color: white;
+}
+
+.botao2 {
+    background-color: transparent;
+    color: var(--teal-button);
+    text-align: center;
+}
+
+/* --- HOME --- */
+.layout-aplicativo {
+    display: grid;
+    grid-template-columns: 80px 1fr 300px;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.barra-rolagem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    border-right: 1px solid var(--border-color);
+}
+
+.logo img {
+    width: 40px;
+    margin-bottom: 30px;
+}
+
+.links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.links a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: var(--text-light);
+}
+
+.home-quadro {
+    padding: 20px;
+    border-right: 1px solid var(--border-color);
+}
+
+.barra-pesquisa {
+    display: flex;
+    background: var(--bg-card);
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.barra-pesquisa input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    outline: none;
+}
+
+.barra-pesquisa button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.sugestoes {
+    display: none;
+}
+
+.postagem-caixa {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.postagem-caixa textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: white;
+    resize: none;
+    outline: none;
+    height: 60px;
+}
+
+.postagem-opcoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.postagem-icones button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    margin-right: 8px;
+}
+
+.botao-postagem {
+    background-color: #0084c7;
+    color: white;
+    padding: 6px 16px;
+}
+
+/* --- POSTAGEM --- */
+.postagem-cartao {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Container de Imagem Responsivo e Centralizado */
+.postagem-quadro {
+    width: 100%;
+    max-width: 596px;
+    height: 400px;
+    margin: 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+.postagem-quadro img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.postagem-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0 8px 0;
+}
+
+.usuario-informacoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.usuario {
+    width: 35px;
+    height: 35px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+.usuario-nome {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+.postagem-interacoes {
+    display: flex;
+    gap: 12px;
+}
+
+.botao-icone {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: transform 0.2s ease;
+}
+
+.botao-icone:hover {
+    transform: scale(1.15);
+}
+
+.postagem-conteudo {
+    font-size: 0.9rem;
+    color: #ddd;
+    line-height: 1.4;
+}
+
+.barra-direita {
+    padding: 20px;
+}
+
+.barra-direita h2 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.sugestoes-lista {
+    list-style: none;
+}
+
+.sugestoes-lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.botao-adicionar {
+    background: transparent;
+    border: none;
+    color: var(--teal-button);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- MOBILE --- */
+@media (max-width: 768px) {
+    .cadastro-quadro {
+        flex-direction: column;
+    }
+    
+    .cadastro-logo .logo-grande {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .layout-aplicativo {
+        grid-template-columns: 1fr;
+        padding-bottom: 60px; 
+    }
+    
+    .barra-direita {
+        display: none;
+    }
+    
+    .barra-rolagem {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 50px;
+        background-color: var(--bg-dark);
+        border-right: none;
+        border-top: 1px solid var(--border-color);
+        padding: 0;
+        justify-content: center;
+        z-index: 1000;
+    }
+    
+    .logo {
+        display: none;
+    }
+    
+    .links {
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+    }
+    
+    .sugestoes {
+        display: block;
+        margin-bottom: 20px;
+    }
+    
+    .sugestoes h2 {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+    
+    .usuario-celular {
+        display: flex;
+        gap: 15px;
+        overflow-x: auto;
+    }
+    
+    .usuario-chip {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 0.75rem;
+    }
+}

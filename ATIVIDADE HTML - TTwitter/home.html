@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTwitter - Página Inicial</title>
+    <meta name="description" content="Feed oficial do TTwitter. Fique por dentro dos assuntos do momento e participe das conversas da comunidade.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="home-body">
+    
+    <div class="layout-aplicativo">
+        <nav class="barra-rolagem">
+            <div class="logo">
+                <img src="img/logo.png" alt="TTwitter Logo">
+            </div>
+            <ul class="links">
+                <li><a href="home.html" class="active" aria-label="Home">🏠</a></li>
+                <li><a href="#" aria-label="Notificações">🔔</a></li>
+                <li><a href="#" aria-label="Mensagens">💬</a></li>
+                <li><a href="#" aria-label="Configurações">⚙️</a></li>
+            </ul>
+        </nav>
+
+        <main class="home-quadro">
+
+            <header class="barra-pesquisa">
+                <input type="text" placeholder="Buscar">
+                <button type="button" aria-label="Pesquisar">🔍</button>
+            </header>
+
+            <section class="sugestoes">
+                <h2>Talvez você conheça</h2>
+                <div class="usuario-celular">
+                    <div class="usuario-chip"><div class="usuario"></div><span>@usuario</span></div>
+                    <div class="usuario-chip"><div class="usuario"></div><span>@usuario</span></div>
+                    <div class="usuario-chip"><div class="usuario"></div><span>@usuario</span></div>
+                    <div class="usuario-chip"><div class="usuario"></div><span>@usuario</span></div>
+                </div>
+            </section>
+
+            <section class="postagem-caixa">
+                <textarea placeholder="No que está pensando...?"></textarea>
+                <div class="postagem-opcoes">
+                    <div class="postagem-icones">
+                        <button type="button" aria-label="Anexar Imagem">🖼️</button>
+                        <button type="button" aria-label="Emoji">😊</button>
+                        <button type="button" aria-label="Link">🔗</button>
+                    </div>
+                    <button type="submit" class="botao botao-postagem">Postar</button>
+                </div>
+            </section>
+
+            <article class="postagem-cartao">
+                <div class="postagem-quadro">
+                    <img src="img/postagem.png" alt="Imagem da publicação">
+                </div>
+        
+                <div class="postagem-cabecalho">
+                    <div class="usuario-informacoes">
+                        <div class="usuario"></div>
+                        <span class="usuario-nome">@usuario</span>
+                    </div>
+                    <div class="postagem-interacoes">
+                        <button type="button" class="botao-icone">💬</button>
+                        <button type="button" class="botao-icone">👍</button>
+                        <button type="button" class="botao-icone heart">❤️</button>
+                    </div>
+                </div>
+
+                <p class="postagem-conteudo">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero.
+                </p>
+            </article>
+
+        </main>
+
+        <aside class="barra-direita">
+            <h2>Pessoas que você talvez conheça</h2>
+            <ul class="sugestoes-lista">
+                <li>
+                    <div class="usuario-informacoes">
+                        <div class="usuario"></div>
+                        <span>@usuario</span>
+                    </div>
+                    <button type="button" class="botao-adicionar">Adicionar</button>
+                </li>
+                <li>
+                    <div class="usuario-informacoes">
+                        <div class="usuario"></div>
+                        <span>@usuario</span>
+                    </div>
+                    <button type="button" class="botao-adicionar">Adicionar</button>
+                </li>
+                <li>
+                    <div class="usuario-informacoes">
+                        <div class="usuario"></div>
+                        <span>@usuario</span>
+                    </div>
+                    <button type="button" class="botao-adicionar">Adicionar</button>
+                </li>
+            </ul>
+        </aside>
+    </div>
+
+</body>
+
+</html>
